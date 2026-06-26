@@ -1,1 +1,8 @@
-"""Evaluation script for brain MRI models."""
+"""
+腦部 MRI 模型的評估腳本模組。
+
+本檔案負責：
+  - 在驗證集或測試集上計算準確率、混淆矩陣等指標
+  - 載入已訓練模型進行推論
+  - 輸出評估結果至 outputs/
+"""
